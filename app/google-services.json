@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "121217181386",
+    "project_id": "pushnotificationsjet",
+    "storage_bucket": "pushnotificationsjet.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:121217181386:android:df46c9e9e768bd4c2cf633",
+        "android_client_info": {
+          "package_name": "com.pushnotificationsjet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHWB_1DTAF97dTT4krPNvGISwGKr-A2tI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
